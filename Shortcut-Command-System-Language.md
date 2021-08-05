@@ -1,1 +1,1 @@
-wip
+I created my own Command Language which would be easy to parse and dosn't require line breaks. This system supports all modifier on Windows (and probably Linux) and special keys to bea pressed and released in whatever order.
