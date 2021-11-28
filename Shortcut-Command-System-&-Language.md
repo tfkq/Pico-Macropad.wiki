@@ -15,7 +15,7 @@ Generally speaking, all commands start with `$` and only contain two letters, wi
 ### Toggled commands
 
 1. *these are always the one on the left side of the keyboard*
-2. *the Keyword in the bracket is the input to the [Keyboard library](https://www.arduino.cc/reference/en/language/functions/usb/keyboard/) (`Keyboard.print(<Keyword>);`)*
+2. *the keyword in the bracket is the input to the [Keyboard library](https://www.arduino.cc/reference/en/language/functions/usb/keyboard/) (`Keyboard.print(<Keyword>);`)*
 3. *as mentioned, these keys are toggled on and off*
 
 | Command | Explanation                         |
@@ -40,7 +40,7 @@ Generally speaking, all commands start with `$` and only contain two letters, wi
 | $D      | Delete                                                       |
 | $$      | $ (in case you need a dollar sign)                           |
 | $Fxx    | All the F-keys your computer supports. "xx" can be replaced with a number from 1 to 24 |
-| $dxxxx$ | This one starts a delay. The time is given in milliseconds and is limited to four digits. Please note that this stops the whole program and it waits until the time is past. You won't be able to do other things with it in the meantime. (Technically it's not a key on the keyboard, but I won't make another table with only one entry) |
+| $dxxxx$ | This one starts a delay. The time is given in milliseconds and is limited to four digits. Please note that this stops the whole program and it waits until the time is past. You won't be able to do other things with it in the meantime. |
 
 ### Examples
 
