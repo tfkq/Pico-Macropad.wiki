@@ -1,4 +1,4 @@
-I created my own Command Language which would be easy to parse and doesn't require line breaks. This system supports all modifier on Windows (and probably Linux) and special keys to be pressed and released in whatever order.
+I created my own Command Language which would be easy to parse and doesn't require line breaks. This system supports all modifier on Windows (and maybe UNIX, but I haven't tested) and special keys to be pressed and released in whatever order.
 
 ## Sending letters / text
 
