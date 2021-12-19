@@ -4,7 +4,7 @@ I created my own Command Language which would be easy to parse and doesn't requi
 
 To send plain text you just use ... plain text! For example if you want a macro typing "Hello World!" for you, you would just type it like that.
 
-However, there are some problems when your computer is set to a keyboard-layout other than the standard English (QWERTY) one. Especially the special keys are problematic, and I couldn't find a way to fix this yet. 
+However, there are some problems when your computer is set to a keyboard-layout other than the standard English (QWERTY) one. Especially special letters (@,#,+,*,...) are problematic, and I couldn't find a way to fix this yet. 
 
 ## Commands
 
