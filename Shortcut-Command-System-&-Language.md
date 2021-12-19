@@ -16,7 +16,7 @@ Generally speaking, all commands start with `$` and only contain two letters, wi
 
 1. *these are always the one on the left side of the keyboard*
 2. *the keyword in the bracket is the input to the [Keyboard library](https://www.arduino.cc/reference/en/language/functions/usb/keyboard/) (`Keyboard.print(<Keyword>);`)*
-3. *as mentioned, these keys are toggled on and off*
+3. *as mentioned, these keys are toggled on and off, so don't forget to toggle them off at the end*
 
 | Command | Explanation                         |
 | ------- | ----------------------------------- |
